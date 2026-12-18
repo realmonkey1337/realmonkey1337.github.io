@@ -1,0 +1,33 @@
+name: Publish ChistoDom
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/configure-pages@v5
+      - name: Restore site folders
+        run: |
+          mkdir -p _site/css _site/js _site/img
+          cp -- index.html about.html news.html services.html _site/
+          cp -- style.min.css _site/css/
+          cp -- app.min.js data.min.js _site/js/
+          cp -- *.jpg logo.svg _site/img/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deployment
