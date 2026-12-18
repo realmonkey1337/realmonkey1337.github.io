@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ЧистоДом — новости и акции компании." />
+    <title>Новости — ЧистоДом</title>
+    <link rel="icon" href="img/logo.svg" />
+    <link rel="stylesheet" href="css/style.min.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">К содержанию</a>
+    <header class="site-header">
+      <div class="wrap head">
+        <a class="brand" href="index.html">
+          <img src="img/logo.svg" alt="" width="34" height="34" />
+          <span>ЧистоДом</span>
+        </a>
+        <nav class="main-nav" id="main-nav" aria-label="Основное меню">
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="services.html">Услуги</a></li>
+            <li><a class="is-active" href="news.html" aria-current="page">Новости</a></li>
+            <li><a href="about.html">О компании</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-primary head-cta" href="#order">Заказать уборку</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button>
+      </div>
+    </header>
+
+    <main class="wrap" id="main">
+      <div class="page-head">
+        <p class="eyebrow">Новости</p>
+        <h1>Новости и акции</h1>
+        <p class="lead">Скидки, полезные советы и то, что у нас нового.</p>
+      </div>
+
+      <div class="news-layout">
+        <div id="news"></div>
+
+        <section class="panel" aria-labelledby="sub-title">
+          <h2 id="sub-title">Подписка на акции</h2>
+          <p>Пишем нечасто и по делу: скидки и сезонные предложения.</p>
+          <form id="sub-form" novalidate>
+            <div class="form-row">
+              <label for="sub-email">Ваш e-mail</label>
+              <input type="email" id="sub-email" placeholder="name@example.com" autocomplete="email" />
+              <p class="field-error" id="sub-email-error" hidden>Введите корректный e-mail</p>
+            </div>
+            <button class="btn btn-primary" type="submit">Подписаться</button>
+            <p class="form-ok" id="sub-ok" role="status"></p>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img src="img/logo.svg" alt="" width="30" height="30" />
+            <span>ЧистоДом</span>
+          </a>
+          <p>Убираем квартиры, дома и офисы. Приезжаем со своими средствами и инвентарём.</p>
+        </div>
+        <nav aria-label="Разделы сайта">
+          <h2 class="footer-title">Разделы</h2>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="services.html">Услуги</a></li>
+            <li><a href="about.html">О компании</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="footer-title">Заказ</h2>
+          <ul>
+            <li><a href="#order">Оставить заявку</a></li>
+            <li><a href="index.html#calc">Рассчитать стоимость</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <p>© ЧистоДом, 2026</p>
+        <p>Работаем без выходных</p>
+      </div>
+    </footer>
+
+    <script src="js/data.min.js"></script>
+    <script src="js/app.min.js"></script>
+  </body>
+</html>

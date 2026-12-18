@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ЧистоДом — услуги и цены: уборка квартир, домов и офисов." />
+    <title>Услуги и цены — ЧистоДом</title>
+    <link rel="icon" href="img/logo.svg" />
+    <link rel="stylesheet" href="css/style.min.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">К содержанию</a>
+    <header class="site-header">
+      <div class="wrap head">
+        <a class="brand" href="index.html">
+          <img src="img/logo.svg" alt="" width="34" height="34" />
+          <span>ЧистоДом</span>
+        </a>
+        <nav class="main-nav" id="main-nav" aria-label="Основное меню">
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a class="is-active" href="services.html" aria-current="page">Услуги</a></li>
+            <li><a href="news.html">Новости</a></li>
+            <li><a href="about.html">О компании</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-primary head-cta" href="#order">Заказать уборку</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button>
+      </div>
+    </header>
+
+    <main class="wrap" id="main">
+      <div class="page-head">
+        <p class="eyebrow">Услуги</p>
+        <h1>Услуги и цены</h1>
+        <p class="lead">Цены указаны за квадратный метр. Итоговую сумму назовём до начала работ, чтобы не было сюрпризов.</p>
+      </div>
+
+      <form class="filters" id="filters" role="search">
+        <label class="visually-hidden" for="q">Поиск услуги</label>
+        <input type="search" id="q" placeholder="Название услуги…" />
+        <label class="visually-hidden" for="cat">Категория</label>
+        <select id="cat">
+          <option value="">Все категории</option>
+          <option value="home">Для дома</option>
+          <option value="office">Для бизнеса</option>
+        </select>
+        <button class="btn btn-primary" type="submit">Найти</button>
+      </form>
+      <p class="result-count" id="count" role="status"></p>
+
+      <ul class="cards" id="list"></ul>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img src="img/logo.svg" alt="" width="30" height="30" />
+            <span>ЧистоДом</span>
+          </a>
+          <p>Убираем квартиры, дома и офисы. Приезжаем со своими средствами и инвентарём.</p>
+        </div>
+        <nav aria-label="Разделы сайта">
+          <h2 class="footer-title">Разделы</h2>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="news.html">Новости</a></li>
+            <li><a href="about.html">О компании</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="footer-title">Заказ</h2>
+          <ul>
+            <li><a href="#order">Оставить заявку</a></li>
+            <li><a href="index.html#calc">Рассчитать стоимость</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <p>© ЧистоДом, 2026</p>
+        <p>Работаем без выходных</p>
+      </div>
+    </footer>
+
+    <script src="js/data.min.js"></script>
+    <script src="js/app.min.js"></script>
+  </body>
+</html>
